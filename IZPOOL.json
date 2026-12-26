@@ -1,0 +1,1081 @@
+{
+  "version": 1,
+  "Zombies": [
+    {
+      "ZombieType": "tutorial_imp",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "nutcracker",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "raincoat",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "zombie_bobsled_team",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "catapult",
+      "SunCost": 350
+    },
+    {
+      "ZombieType": "zomboni",
+      "SunCost": 350
+    },
+    {
+      "ZombieType": "tutorial_gargantuar",
+      "SunCost": 500
+    },
+    {
+      "ZombieType": "mummy",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "mummy_armor1",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "mummy_armor2",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "mummy_armor4",
+      "SunCost": 250
+    },
+    {
+      "ZombieType": "mummy_flag",
+      "SunCost": 75
+    },
+    {
+      "ZombieType": "mummy_flag_veteran",
+      "SunCost": 125
+    },
+    {
+      "ZombieType": "egypt_imp",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "explorer",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "ra",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "tomb_raiser",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "explorer_veteran",
+      "SunCost": 275
+    },
+    {
+      "ZombieType": "pharaoh",
+      "SunCost": 275
+    },
+    {
+      "ZombieType": "egypt_gargantuar",
+      "SunCost": 500
+    },
+    {
+      "ZombieType": "pirate",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "pirate_armor1",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "pirate_armor2",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "pirate_armor4",
+      "SunCost": 250
+    },
+    {
+      "ZombieType": "pirate_flag",
+      "SunCost": 75
+    },
+    {
+      "ZombieType": "pirate_flag_veteran",
+      "SunCost": 125
+    },
+    {
+      "ZombieType": "pirate_imp",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "pelican",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "seagull",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "swashbuckler",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "barrelroller",
+      "SunCost": 275
+    },
+    {
+      "ZombieType": "pirate_captain",
+      "SunCost": 275
+    },
+    {
+      "ZombieType": "cannon",
+      "SunCost": 350
+    },
+    {
+      "ZombieType": "pirate_gargantuar",
+      "SunCost": 500
+    },
+    {
+      "ZombieType": "cowboy",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "cowboy_armor1",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "cowboy_armor2",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "cowboy_armor4",
+      "SunCost": 250
+    },
+    {
+      "ZombieType": "cowboy_flag",
+      "SunCost": 75
+    },
+    {
+      "ZombieType": "cowboy_flag_veteran",
+      "SunCost": 125
+    },
+    {
+      "ZombieType": "poncho_plate",
+      "SunCost": 175
+    },
+    {
+      "ZombieType": "chicken_farmer",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "prospector",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "piano",
+      "SunCost": 275
+    },
+    {
+      "ZombieType": "west_bull",
+      "SunCost": 350
+    },
+    {
+      "ZombieType": "west_bull_veteran",
+      "SunCost": 350
+    },
+    {
+      "ZombieType": "cowboy_gargantuar",
+      "SunCost": 500
+    },
+    {
+      "ZombieType": "iceage",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "iceage_armor1",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "iceage_armor2",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "iceage_armor3",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "iceage_flag",
+      "SunCost": 75
+    },
+    {
+      "ZombieType": "iceage_imp",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "iceage_dodo",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "iceage_weaselhoarder",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "iceage_hunter",
+      "SunCost": 225
+    },
+    {
+      "ZombieType": "iceage_troglobite",
+      "SunCost": 275
+    },
+    {
+      "ZombieType": "iceage_gargantuar",
+      "SunCost": 500
+    },
+    {
+      "ZombieType": "lostcity",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "lostcity_armor1",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "lostcity_armor2",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "lostcity_flag",
+      "SunCost": 75
+    },
+    {
+      "ZombieType": "lostcity_imp",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "lostcity_lostpilot",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "lostcity_impporter",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "lostcity_jane",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "lostcity_relichunter",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "lostcity_excavator",
+      "SunCost": 250
+    },
+    {
+      "ZombieType": "lostcity_bug",
+      "SunCost": 275
+    },
+    {
+      "ZombieType": "lostcity_gargantuar",
+      "SunCost": 500
+    },
+    {
+      "ZombieType": "future",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "future_armor1",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "future_armor2",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "future_armor4",
+      "SunCost": 250
+    },
+    {
+      "ZombieType": "future_flag",
+      "SunCost": 75
+    },
+    {
+      "ZombieType": "future_flag_veteran",
+      "SunCost": 125
+    },
+    {
+      "ZombieType": "future_imp",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "mech_cone",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "future_jetpack",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "future_jetpack_disco",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "future_protector",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "future_jetpack_veteran",
+      "SunCost": 275
+    },
+    {
+      "ZombieType": "disco_mech",
+      "SunCost": 350
+    },
+    {
+      "ZombieType": "football_mech",
+      "SunCost": 350
+    },
+    {
+      "ZombieType": "future_gargantuar",
+      "SunCost": 500
+    },
+    {
+      "ZombieType": "dark",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "dark_armor1",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "dark_armor2",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "dark_armor3",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "dark_armor4",
+      "SunCost": 250
+    },
+    {
+      "ZombieType": "dark_flag",
+      "SunCost": 75
+    },
+    {
+      "ZombieType": "dark_imp",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "dark_imp_dragon",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "dark_juggler",
+      "SunCost": 300
+    },
+    {
+      "ZombieType": "dark_king",
+      "SunCost": 350
+    },
+    {
+      "ZombieType": "dark_wizard",
+      "SunCost": 350
+    },
+    {
+      "ZombieType": "dark_gargantuar",
+      "SunCost": 500
+    },
+    {
+      "ZombieType": "eighties",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "eighties_armor1",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "eighties_armor2",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "eighties_flag",
+      "SunCost": 75
+    },
+    {
+      "ZombieType": "eighties_imp",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "eighties_8bit",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "eighties_punk",
+      "SunCost": 175
+    },
+    {
+      "ZombieType": "eighties_arcade",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "eighties_boombox",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "eighties_breakdancer",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "eighties_glitter",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "eighties_mc",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "eighties_gargantuar",
+      "SunCost": 500
+    },
+    {
+      "ZombieType": "dino",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "dino_armor1",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "dino_armor2",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "dino_armor3",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "dino_armor4",
+      "SunCost": 250
+    },
+    {
+      "ZombieType": "dino_flag",
+      "SunCost": 75
+    },
+    {
+      "ZombieType": "dino_flag_veteran",
+      "SunCost": 125
+    },
+    {
+      "ZombieType": "dino_imp",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "dino_bully_veteran",
+      "SunCost": 275
+    },
+    {
+      "ZombieType": "dino_bully",
+      "SunCost": 300
+    },
+    {
+      "ZombieType": "dino_gargantuar",
+      "SunCost": 500
+    },
+    {
+      "ZombieType": "beach",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "beach_armor1",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "beach_armor2",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "beach_flag",
+      "SunCost": 75
+    },
+    {
+      "ZombieType": "beach_fem",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "beach_fem_armor1",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "beach_fem_armor2",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "duckytube",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "duckytube_armor1",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "duckytube_armor2",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "beach_imp",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "beach_snorkel",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "beach_fisherman",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "beach_surfer",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "beach_octopus",
+      "SunCost": 350
+    },
+    {
+      "ZombieType": "beach_gargantuar",
+      "SunCost": 500
+    },
+    {
+      "ZombieType": "tutorial",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "tutorial_armor1",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "tutorial_armor2",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "tutorial_armor4",
+      "SunCost": 250
+    },
+    {
+      "ZombieType": "tutorial_flag",
+      "SunCost": 75
+    },
+    {
+      "ZombieType": "tutorial_flag_veteran",
+      "SunCost": 125
+    },
+    {
+      "ZombieType": "modern_newspaper",
+      "SunCost": 175
+    },
+    {
+      "ZombieType": "modern_superfanimp",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "modern_balloon",
+      "SunCost": 225
+    },
+    {
+      "ZombieType": "newspaper_veteran",
+      "SunCost": 275
+    },
+    {
+      "ZombieType": "modern_allstar",
+      "SunCost": 300
+    },
+    {
+      "ZombieType": "renai_worker",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "renai_armor1",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "renai_armor2",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "renai_armor4",
+      "SunCost": 250
+    },
+    {
+      "ZombieType": "renai_flag",
+      "SunCost": 75
+    },
+    {
+      "ZombieType": "renai_ballet",
+      "SunCost": 175
+    },
+    {
+      "ZombieType": "renai_gliding",
+      "SunCost": 175
+    },
+    {
+      "ZombieType": "renai_hamlet",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "renai_juliet",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "renai_perfumer",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "renai_sherlock",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "renai_romeo",
+      "SunCost": 225
+    },
+    {
+      "ZombieType": "renai_carver",
+      "SunCost": 250
+    },
+    {
+      "ZombieType": "renai_gargantuar",
+      "SunCost": 500
+    },
+    {
+      "ZombieType": "kongfu_basic",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "kongfu_basic_armor1",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "kongfu_basic_armor2",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "kongfu_basic_armor4",
+      "SunCost": 250
+    },
+    {
+      "ZombieType": "kongfu_flag",
+      "SunCost": 75
+    },
+    {
+      "ZombieType": "kongfu_monk_basic",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "kongfu_monk_cone",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "kongfu_monk_bucket",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "kongfu_monk_armor4",
+      "SunCost": 250
+    },
+    {
+      "ZombieType": "kongfu_monk_flag",
+      "SunCost": 75
+    },
+    {
+      "ZombieType": "kongfu_monk_imp",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "kongfu_agile_bronze",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "kongfu_drink",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "kongfu_magic_bronze",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "kongfu_monk_blade",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "kongfu_monk_drink",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "kongfu_monk_nunchaku",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "kongfu_monk_torch",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "kongfu_qigong",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "kongfu_selfexplode",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "kongfu_torch",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "kongfu_hammer",
+      "SunCost": 225
+    },
+    {
+      "ZombieType": "kongfu_gong",
+      "SunCost": 350
+    },
+    {
+      "ZombieType": "kongfu_strong_bronze",
+      "SunCost": 350
+    },
+    {
+      "ZombieType": "skycity",
+      "SunCost": 75
+    },
+    {
+      "ZombieType": "skycity_armor1",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "skycity_armor2",
+      "SunCost": 175
+    },
+    {
+      "ZombieType": "skycity_armor4",
+      "SunCost": 250
+    },
+    {
+      "ZombieType": "skycity_flag",
+      "SunCost": 75
+    },
+    {
+      "ZombieType": "skycity_ggtimp",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "skycity_electric",
+      "SunCost": 275
+    },
+    {
+      "ZombieType": "skycity_battleplane",
+      "SunCost": 350
+    },
+    {
+      "ZombieType": "skycity_twinsplane",
+      "SunCost": 350
+    },
+    {
+      "ZombieType": "skycity_gargantuar",
+      "SunCost": 500
+    },
+    {
+      "ZombieType": "steam_worker",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "steam_armor1",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "steam_armor2",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "steam_armor4",
+      "SunCost": 250
+    },
+    {
+      "ZombieType": "steam_flag",
+      "SunCost": 75
+    },
+    {
+      "ZombieType": "steam_imp",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "steam_coal_miner",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "steam_gentleman",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "steam_stove",
+      "SunCost": 275
+    },
+    {
+      "ZombieType": "steam_gargantuar",
+      "SunCost": 500
+    },
+    {
+      "ZombieType": "atlantis_basic",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "atlantis_armor1",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "atlantis_armor2",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "atlantis_armor4",
+      "SunCost": 250
+    },
+    {
+      "ZombieType": "atlantis_flag",
+      "SunCost": 75
+    },
+    {
+      "ZombieType": "atlantis_land_basic",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "atlantis_land_armor1",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "atlantis_land_armor2",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "atlantis_land_armor4",
+      "SunCost": 250
+    },
+    {
+      "ZombieType": "atlantis_land_flag",
+      "SunCost": 75
+    },
+    {
+      "ZombieType": "classic_tutorial",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "classic_tutorial_armor1",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "classic_tutorial_armor2",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "classic_tutorial_flag",
+      "SunCost": 75
+    },
+    {
+      "ZombieType": "classic_swimmingring",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "classic_swimmingringcone",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "classic_swimmingringbucket",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "classic_tutorial_imp",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "classic_dancer",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "classic_pole_vaulting",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "classic_screendoor",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "classic_dolphin_rider_zombie",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "classic_ladder",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "classic_modern_balloon",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "classic_modern_newspaper",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "classic_pogo",
+      "SunCost": 225
+    },
+    {
+      "ZombieType": "classic_dancer_king",
+      "SunCost": 350
+    },
+    {
+      "ZombieType": "classic_tutorial_gargantuar",
+      "SunCost": 500
+    },
+    {
+      "ZombieType": "roman",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "roman_armor1",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "roman_armor2",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "roman_armor3",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "roman_armor4",
+      "SunCost": 250
+    },
+    {
+      "ZombieType": "roman_flag",
+      "SunCost": 75
+    },
+    {
+      "ZombieType": "roman_imp",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "roman_healer",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "roman_ballista",
+      "SunCost": 275
+    },
+    {
+      "ZombieType": "roman_medusa",
+      "SunCost": 350
+    },
+    {
+      "ZombieType": "roman_gargantuar",
+      "SunCost": 500
+    },
+    {
+      "ZombieType": "zcorp",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "zcorp_armor1",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "zcorp_armor2",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "zcorp_flag",
+      "SunCost": 75
+    },
+    {
+      "ZombieType": "zcorp_fem",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "zcorp_fem_armor1",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "zcorp_fem_armor2",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "zcorp_imp",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "zcorp_consultant",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "zcorp_helpdesk",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "zcorp_racer_chair",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "zcorp_gargantuar",
+      "SunCost": 500
+    },
+    {
+      "ZombieType": "carnie",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "carnie_armor1",
+      "SunCost": 100
+    },
+    {
+      "ZombieType": "carnie_armor2",
+      "SunCost": 150
+    },
+    {
+      "ZombieType": "carnie_armor4",
+      "SunCost": 250
+    },
+    {
+      "ZombieType": "carnie_flag",
+      "SunCost": 75
+    },
+    {
+      "ZombieType": "carnie_imp",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "carnie_imp_twins",
+      "SunCost": 50
+    },
+    {
+      "ZombieType": "carnie_firebreather",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "carnie_stiltwalker",
+      "SunCost": 200
+    },
+    {
+      "ZombieType": "carnie_cannon",
+      "SunCost": 275
+    },
+    {
+      "ZombieType": "carnie_magician",
+      "SunCost": 350
+    },
+    {
+      "ZombieType": "carnie_gargantuar",
+      "SunCost": 500
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+﻿类别,库内地址,符号,目的地址或长度,用途
+代码段,0x6a0000,prepare,22004,从 producer 开始，包含选卡、解析、卡片展示、世界名与两张常量表。
+代码段,0x6a8000,iz_owned_bridge,72,按名称判断拥有状态和修正脑子网格位置。
+代码段,0x6a8100,iz_plant_death,236,从 iz_shovel_draw 开始，包含禁铲和通用死亡入口。
+代码段,0x6a8500,iz7_zombie,576,僵尸及植物更新、接触位登记与死亡结算分支。
+代码段,0x28e6f8c,spawn_checked,108,有效性检查与生成定位。
+代码段,0xf294e8,iz_initial_plant_hook,172,初始植物、允许负列、控制等级和常规阳光。
+代码段,0xf29d38,try_place,264,放置条件判断、实际生成和扣费。
+代码段,0xf29ee8,credit,68,合并目标行位、计算实际增加的阳光。
+代码段,0xf29bcc,should_win,84,区分 IZ 与普通关卡，拦截过期会话。
+代码段,0x818f24,goals_complete,16,判断五路位图是否为 31。
+BL,0x14e5080,prepare,0x6a070c,初始化棋盘时按 Description 选择卡池并保存当前局次。
+B,0x2aa7ce0,match_map,0x6a0e14,比较世界名，保留六个移植世界并识别 iz。
+BL,0x13036e4,choose,0x6a0ce0,构造候选卡时，仅放行本局可用的僵尸卡。
+B,0x16c4b94,visible,0x6a0c30,第一个可见性查询，隐藏目标及非本局僵尸卡。
+B,0x16c4ee0,viewer,0x6a0c88,第二个展示入口独立保留自己的普通植物回退地址。
+B,0x1edbec8,iz_owned_bridge,0x6a8000,由名称解析类型后改查僵尸池，避开植物存档的拥有列表。
+BL,0xf6c534,owned,0x6a0be0,从 x19+0x20 取类型编号，结果存入 w21。
+BL,0x1220dc0,owned,0x6a0be0,从 x20+0x20 取编号，w20 低位决定是否转到 0x1221024。
+BL,0x122123c,owned,0x6a0be0,从 x19+0x20 取编号，w19 低位决定是否转到 0x1221390。
+BL,0x130a84c,owned,0x6a0be0,从 x23+0x20 取编号，w0 低位决定是否转到 0x130a868。
+B,0x16c4f50,price,0x6a0a94,读取本局卡价，普通对象继续走等级费用。
+BL,0x1ff3320,packet_level_flag,0x6a0e98,对 iz_ 类型取基础属性，避免查不存在的植物等级数据。
+B,0x1d21510,seed_event,0xf29458,外部事件桥。IZ 保留卡片动作，跳过仅适用于植物的检查。
+B,0x1d21754,seed_bridge,0xf29498,外部放置桥。整理坐标、引用并将返回码 2 转换为放置成功。
+BL,0xf294c8,use,0x6a0d14,从放置桥传入列、行和卡片弱引用，转发一笔生成请求。
+BL,0x818d30,try_place,0xf29d38,格心已换算为行列，检查余额、重入和空闲实体槽。
+BL,0x818d84,spawn_checked,0x28e6f8c,在创建前核实棋盘和僵尸类型弱引用。
+BL,0x818dcc,iz_position,0x28e6fd0,新实体定位前检查气球护甲并设置高度。
+B,0xfcafcc,iz_initial_column_hook,0xf294f8,额外允许本局初始植物使用第 -1 列。
+BL,0xfcb008,iz_initial_plant_hook,0xf294e8,根据 IZ 棋盘标志选择初始植物的创建路径。
+BL,0x13c7584,iz_plant_level_hook,0xf29534,只在本局将等级相关参数归零。
+BL,0xf29b04,producer,0x6a0000,按类型名分类，供植物登记时记录奖励类别。
+B,0xf29b44,iz_goal_grid,0x6a8034,把已创建的脑子移回逻辑列 -1。
+B,0xf29b80,iz_no_dig,0x6a8164,登记时写防铲标志，保留奖励分类参数。
+B,0xf29d30,iz7_register,0x6a86fc,写目标行位，清除本槽残余的接触标记。
+B,0x1479294,iz_sun_drop_hook,0xf29564,中止本局的常规产阳光回调。
+B,0x206050c,iz_shovel_draw,0x6a8100,禁止绘制本局铲子。
+B,0x2060668,iz_shovel_input,0x6a8130,禁止响应本局铲子输入。
+BL,0x16913f0,iz7_zombie,0x6a8500,僵尸更新后记录腾空单位接触的目标行。
+BL,0x1f1b108,iz7_plant,0x6a8648,初始目标更新时按身份消费对应行的接触标记。
+B,0x16a3acc,bite_hook,0xf295a4,外部啃食桥。比较攻击前后生命，致死时以原因 1 通知。
+B,0x1f1a480,iz_plant_death,0x6a8174,植物进入死亡流程时以原因 2 通知，涵盖非啃食攻击。
+B,0xf29eb4,iz7_settle,0x6a8708,共用实体槽先清再奖，防止同一次死亡重复计入。
+BL,0x14f1e70,world_step,0x69c160,保留已有世界更新逻辑。其尾部再转入胜负判断。
+B,0x69c558,should_win,0xf29bcc,IZ 检查五路目标，其余棋盘交还游戏。
+符号,0x69ba7c,original_plant,,先执行已有世界移植的植物更新回调，再消费接触标记。
+符号,0x69bdb4,original_zombie,,先执行已有世界移植的僵尸更新回调，再判断飞行接触。
+符号,0x6a0adc,iz_here,,指向 prepare.c 的 here，为按名查卡桥确认本局。
+符号,0x6a0b30,iz_lookup,,指向 prepare.c 的 lookup，同时核对描述对象的 ID 和名称。
+符号,0x6a0fcc,solar,,产阳光植物内部名表。
+符号,0x6a129c,defaults,,269 条默认卡片，读取卡池失败时使用。
+符号,0x818b6c,row_death,,核对棋盘、同步阳光、查找死亡实体并结算，实际有奖励时回写余额。
+符号,0x818c20,place_at,,验证活动棋盘及坐标，读余额，调用 try_place，成功后把余额写回棋盘。
+符号,0x818f24,goals_complete,,检查 mode + 4 处的五位目标掩码是否等于 31。
+符号,0xf29684,string_data,,解读本版 C++ 字符串的短串和长串布局，取字符首地址。
+符号,0xf2969c,resolve,,通过引擎弱引用系统解析关卡对象或类型对象，失效时返回空。
+符号,0xf2979c,old_cost,,卡片未被当前 IZ 识别时使用既有价格和等级逻辑。
+符号,0xf29808,active,,选卡模块调用的棋盘检查函数，核对 iz_board 与游戏当前棋盘。
+符号,0xf298f0,old_place,,不是本局时将坐标和卡片引用交还给既有放置处理器。
+符号,0xf299ec,init_mode,,按局次初始化放置器、实体表和棋盘回调，同一局重复调用保留进度。
+符号,0xf29acc,iz_initial_plant,,创建并登记本局防守者，处理场外脑子的特殊落点。
+符号,0xf29b74,goal_done,,移动脑子后回到初始植物登记流程，跳过旧的显示位置调整。
+符号,0xf29b84,plant_next,,写防铲标志并恢复奖励类别后，继续传递登记参数。
+符号,0xf29d34,register_resume,,写入目标位并清接触标记后的登记续接点。
+符号,0xf29ee8,credit,,结算成功路径。按奖励类型增加阳光并合并胜利位图。
+符号,0xf29f24,ignored,,无效死亡原因的返回点，沿用 w8 中的零奖励。
+符号,0xfb2398,set_position,,将最终三维位置交给游戏的实体定位函数。
+符号,0xfcafd0,original_initial_column_ok,,正常列或获准的场外目标列继续创建的位置。
+符号,0xfcb0a4,original_initial_column_rejected,,无效列回到原跳过逻辑的位置。
+符号,0x13c7648,stock_plant_b,,无 IZ 棋盘时使用的原初始植物创建函数。
+符号,0x1479298,original_sun_drop_next,,普通模式恢复栈帧后继续常规阳光掉落。
+符号,0x14e0fd4,stock_win,,非本局交回原有胜负函数，不改变普通关卡规则。
+符号,0x14e50b8,stock_setup,,新卡池准备完成后继续执行游戏棋盘初始化。
+符号,0x1691c8c,dead,,判断传入僵尸是否已死亡，排除尚未释放的实体。
+符号,0x1692dd4,has_armor,,查询新僵尸是否具有指定护甲，返回值最低位代表命中。
+符号,0x16c4b98,resume_visible,,重放普通可见性函数首条指令后的续接点。
+符号,0x16c4ee4,resume_view,,重放第二个展示函数首条指令后的续接点。
+符号,0x172f4b8,current,,从游戏取得当前棋盘，供飞行接触模块检查。
+符号,0x1edbecc,owned_resume,,普通对象读取玩家列表后继续原有拥有状态查询。
+符号,0x1edbf0c,owned_finish,,按名字查卡已有结果，进入原函数的引用清理与返回部分。
+符号,0x1f167c8,stock_initialize_plant,,实际执行植物初始化。IZ 入口已清零两个等级输入。
+符号,0x1f177d8,stock_grid,,植物网格设置函数。传入植物、列和行，同步场外目标逻辑位置。
+符号,0x1f1a484,death_next,,保存的参数已还原，继续执行原植物死亡逻辑。
+符号,0x2060510,stock_draw_next,,普通模式恢复铲子绘制函数栈帧后继续的位置。
+符号,0x206066c,stock_input_next,,普通模式恢复铲子输入函数栈帧后继续的位置。
+符号,0x21347ec,old_owned,,普通植物按整数编号查询拥有状态的原入口。
+符号,0x2147cf8,stock_level_flag,,普通类型的属性等级查询，保留原有返回约定。
+符号,0x220bb54,load_file,,通过文件服务打开游戏内路径并填充缓冲，返回值最低位表示成功。
+符号,0x226bdec,buf_new,,初始化文件服务所需的缓冲对象。
+符号,0x226be0c,buf_free,,释放缓冲对象，之后不得使用 buf_data 返回的地址。
+符号,0x226c1e8,buf_size,,返回缓冲中的有效字节数，用于限制解析游标。
+符号,0x226db48,buf_data,,返回文件内容的只读起点，生命周期受缓冲对象约束。
+符号,0x28e67ec,find_type,,按内部僵尸名取得生成所需的类型引用，查不到时拒绝放置。
+符号,0x28e6e60,old_setup,,不是本版自选标记时沿用既有棋盘识别与初始化路径。
+符号,0x2aa7f14,balloon_key,,保存本版护甲键 Ballon 的短字符串对象，拼写须与游戏完全一致。
+符号,0x2d67d50,director_ptr,,游戏主对象指针槽，解引用后在 +0x808 取得当前棋盘。
+符号,0x2d7aee8,files,,游戏文件服务指针槽，读取 packages/izpool.rton 时使用。
+符号,0x2df6000,iz_board,,保存活动 IZ 棋盘指针的全局槽，空值表示没有可用棋盘。
+符号,0x2df6008,mode,,本局状态区起点，包含余额、目标位、实体表、接口表和请求槽。
+符号,0x2df7380,mode_board,,mode + 0x1378，放置器初始化时绑定的棋盘指针。
+符号,0x2df73c8,initialized_generation,,初始化 mode 时记录的局次。须与 generation 相等。
+符号,0x2df73cc,generation,,新会话建立时递增的局次，防止棋盘地址复用造成跨局误判。
+符号,0x2df73d8,legacy,,旧开局阳光开关。新关卡写零，保留关卡配置的初始阳光。
+符号,0x2df73dc,first_column,,从关卡标记取出的最低可放置列，当前支持 5 和 6。
+符号,0x2df7800,old_count,,既有固定卡组的计数，新卡池接管时清零，避免加载旧映射。
+符号,0x2e09000,session,,当前选卡会话的可写区，保存棋盘、局次、数量和按 ID 排列的卡池。
