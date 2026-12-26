@@ -1,51 +1,5 @@
 # IZ 模式源码导读
 
-在 IZ-Fix7.py 所在目录执行。若移动了源码，请把 APK 和 Zig 路径改为实际路径。
-
-~~~text
-IZ 核心源码使用说明 · 国际版 ROW 1042 · ARM64 · Fix7
-
-一、只想查看和导出源码
-    在 Windows 安装 Python 3.12 后，双击同目录的“导出源码.cmd”。
-    它在脚本旁生成 IZ-Fix7-源码 文件夹及同名 ZIP。已有同名输出时自动追加序号。
-    也可在脚本所在文件夹打开 PowerShell，按需要执行下面任意一行。
-
-    python .\IZ-Fix7.py --export
-    python .\IZ-Fix7.py --zip
-    python .\IZ-Fix7.py --export ".\我的源码" --zip ".\我的源码.zip"
-
-    --out 与 --export 等效。省略路径时输出到脚本旁；手写的相对路径以当前工作目录为准。
-    指定的目录或 ZIP 必须是新路径，以保护已编辑的文件。含空格的路径请加双引号。
-    普通导出只使用 Python 标准库，无需 APK、OBB、编译器和模拟器。
-
-二、导出了什么
-    导出结果保留本脚本和双击入口，解压到新目录后也可以继续导出或编译核对。
-    README.md 含本说明、代码段、跳转和外部符号索引。地址索引.csv 可用表格软件筛选。
-    prepare.c 配合 pool.h 管理卡池。try_place.c 负责生成检查与扣费。
-    iz7_zombie.c 处理腾空接触。大写 .S 是 ARM64 汇编，各段 .ld 是链接脚本。
-    IZPOOL.json 和 reward500.json 是从本文件导出的可读数据，不能直接替换游戏 RTON。
-    要保留修改，请改本文件中对应的 C、汇编或数据块后重新导出。
-    直接编辑已导出的 .c 或 .S 不会同步回来，本脚本编译的是内嵌源码。
-
-三、核对当前源码
-    python .\IZ-Fix7.py
-    python .\IZ-Fix7.py --apk "..\Worlds1042-IZ90-Fix7\PVZ2.apk"
-    python .\IZ-Fix7.py --apk "..\Worlds1042-IZ90-Fix7\PVZ2.apk" --zig "..\renai-row-port\reverse-lanes\izm\.build\zig-wheel\ziglang\zig.exe"
-
-    不带参数只检查内置数据和地址说明。--apk 只读检查 ARM64 库指纹、269 条卡片数据和 35 个入口。
-    --zig 指向 Zig 0.15.2，临时编译 10 段。两项合用才逐字节核对编译结果。
-    需要保留分段二进制时加 --export 新目录。ZIP 仅含源码和说明。改过逻辑后与原版 Fix7 有差异是可能的。
-    执行时请在可写目录中运行。指纹不符请核对版本，不要将本文件地址套用到其它 SO。
-    本工具不写入游戏、不签名、不启动游戏。它不含整个引擎，不能单独生成可安装 APK。
-
-四、从哪里读
-    选卡与放置    prepare → choose / lookup → use → place_at → try_place
-    死亡与胜负    iz_plant_death → row_death → iz7_settle → credit → should_win → goals_complete
-    飞行接触      iz7_zombie 标记本行 → iz7_plant 确认目标 → 引擎死亡流程
-    数据与链接    POOL、SOLAR、MODULES、SYMBOLS、HOOKS。搜索十六进制地址或符号即可定位。
-    以上是各阶段的阅读顺序。胜负由世界更新单独检查，credit 不直接调用 should_win。
-~~~
-
 ## 怎样读 SO 的修改位置
 
 这些名字来自本项目。表中的地址是 Fix7 ELF 的链接虚拟地址。运行时地址等于加载偏移加表中地址。
